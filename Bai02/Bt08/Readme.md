@@ -31,7 +31,7 @@ Tổ chức ứng dụng có nhiều khu vực chức năng và kết hợp các
 | 4 | FavoriteCard | Hiển thị địa điểm yêu thích |
 | 5 | ProfileInfo | Hiển thị thông tin cá nhân |
 
-## 6. Kỹ thuật sử dụng
+## 5. Kỹ thuật sử dụng
 
 - Tab Navigation: Điều hướng giữa Trang chủ, Yêu thích và Cá nhân.
 - Drawer Navigation: Điều hướng Giới thiệu, Cài đặt và Liên hệ.
