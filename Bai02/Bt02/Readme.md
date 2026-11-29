@@ -6,52 +6,56 @@ https://snack.expo.dev/@anhtien_105/learningapp
 
 ## 2. Cấu trúc ứng dụng
 
-- Header.js: Hiển thị thông tin sinh viên.
-
-- StatCard.js: Hiển thị thống kê khóa học.
-
-- CourseCard.js: Hiển thị thông tin và tiến độ môn học.
-
-- BottomMenu.js: Hiển thị thanh điều hướng.
-
-- Home.js: Kết hợp các component thành trang chủ.
-
 - App.js: Thành phần gốc của ứng dụng.
+- Home.js: Màn hình trang chủ, kết hợp các component.
+- Header.js: Hiển thị lời chào và thông tin sinh viên.
+- StatCard.js: Hiển thị thống kê khóa học.
+- CourseCard.js: Hiển thị thông tin và tiến độ các khóa học.
+- BottomMenu.js: Thanh menu điều hướng phía dưới.
 
-## 5. Các đoạn code của component
+## 3. Các chức năng
 
-### Header.js
+### 3.1. Trang chủ
 
-```jsx
-// Dán code Header.js của bạn vào đây
-```
+- Hiển thị lời chào người dùng.
+- Hiển thị thông tin sinh viên.
+- Hiển thị họ tên, mã số sinh viên và lớp.
+- Hiển thị tổng số khóa học.
+- Hiển thị số khóa học đã hoàn thành.
+- Hiển thị số khóa học đang học.
+- Hiển thị danh sách các khóa học.
 
-### StatCard.js
+### 3.2. Thông tin sinh viên – Header
 
-```jsx
-// Dán code StatCard.js của bạn vào đây
-```
+- Hiển thị lời chào người dùng.
+- Hiển thị họ và tên sinh viên.
+- Hiển thị mã số sinh viên.
+- Hiển thị lớp học.
 
-### CourseCard.js
+### 3.3. Thống kê khóa học – StatCard
 
-```jsx
-// Dán code CourseCard.js của bạn vào đây
-```
+- Hiển thị tổng số khóa học.
+- Hiển thị số khóa học đã hoàn thành.
+- Hiển thị số khóa học đang học.
+- Mỗi thẻ thống kê có biểu tượng và màu sắc riêng.
 
-### BottomMenu.js
+### 3.4. Danh sách khóa học – CourseCard
 
-```jsx
-// Dán code BottomMenu.js của bạn vào đây
-```
+- Hiển thị tên khóa học.
+- Hiển thị tên giảng viên.
+- Hiển thị phần trăm tiến độ học tập.
+- Hiển thị thanh tiến độ của từng khóa học.
 
-### Home.js
+### 3.5. Thanh menu – BottomMenu
 
-```jsx
-// Dán code Home.js của bạn vào đây
-```
+- Hiển thị các mục Home, Courses, Schedule và Profile.
+- Cho phép chọn mục menu.
+- Thay đổi trạng thái hiển thị khi chọn mục.
 
-### App.js
+## 4. Các khóa học
 
-```jsx
-// Dán code App.js của bạn vào đây
-```
+Ứng dụng hiển thị các khóa học sau:
+
+- Lập trình Web với Python – Giảng viên: Nguyễn Thanh Hải.
+- Phát triển ứng dụng web hướng máy chủ – Giảng viên: Trần Ngọc Minh.
+- Lập trình trên các thiết bị di động – Giảng viên: Trần Ngọc Minh.
