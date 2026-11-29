@@ -4,16 +4,16 @@
 
 https://snack.expo.dev/@anhtien_105/animateapp
 
-## 3. Cấu trúc các component
+## 2. Cấu trúc các component
 
 - **App:** Component chính, quản lý trạng thái và kết nối các component.
 - **ProgressCard:** Hiển thị mục tiêu tập luyện và thanh tiến độ.
 - **ProgressCard:** Nút bắt đầu tập luyện.
 - **AnimatedMessage:** Hiển thị thông báo động viên, chúc mừng và hiệu ứng hoạt hình.
 
-## 4. Các chức năng và hiệu ứng
+## 3. Các chức năng và hiệu ứng
 
-### 4.1. Theo dõi tiến độ
+### 3.1. Theo dõi tiến độ
 
 Mỗi lần nhấn nút Bắt đầu tập luyện, tiến độ tăng thêm 20%.
 
@@ -26,7 +26,7 @@ if (newProgress === 100) {
 }
 ```
 
-### 4.2. Hiệu ứng thông báo
+### 3.2. Hiệu ứng thông báo
 
 Sử dụng `Animated.spring()` để tạo hiệu ứng phóng to cho thông báo.
 
@@ -39,7 +39,7 @@ Animated.spring(scale, {
 }).start();
 ```
 
-### 4.3. Hiệu ứng chúc mừng
+### 3.3. Hiệu ứng chúc mừng
 
 Khi hoàn thành mục tiêu:
 
