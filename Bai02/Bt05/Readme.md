@@ -1,7 +1,5 @@
 # BÀI TẬP 5. THIẾT KỂ GIAO DIỆN CÓ HIỆU ỨNG ĐỘNG.
 
-Link ứng dụng từ Expo: https://snack.expo.dev/@anhtien_105/animateapp
-
 ## 1.Link ứng dụng Expo:
 
 https://snack.expo.dev/@anhtien_105/animateapp
