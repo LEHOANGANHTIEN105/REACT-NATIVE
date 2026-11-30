@@ -92,32 +92,32 @@ Các component được kết hợp để xây dựng ứng dụng FlashCardApp 
 
 ### 7.1. Màn hình Trang chủ
 
-[Trang chủ FlashCardApp](imagesbt09/01_HomeScreen.png)
+![Trang chủ FlashCardApp](imagesbt09/01_HomeScreen.png)
 
 ### 7.2. Màn hình Flashcard mặt trước
 
-[Flashcard mặt trước](imagesbt09/02_FlashcardFront.png)
+![Flashcard mặt trước](imagesbt09/02_FlashcardFront.png)
 
 ### 7.3. Màn hình Flashcard mặt sau
 
-[Flashcard mặt sau](imagesbt09/03_FlashcardBack.png)
+![Flashcard mặt sau](imagesbt09/03_FlashcardBack.png)
 
 ### 7.4. Màn hình Thanh tiến độ
 
-[Thanh tiến độ học tập](imagesbt09/04_ProgressBar.png)
+![Thanh tiến độ học tập](imagesbt09/04_ProgressBar.png)
 
 ### 7.5. Màn hình Điều khiển học tập
 
-[Các nút điều khiển](imagesbt09/05_StudyControls.png)
+![Các nút điều khiển](imagesbt09/05_StudyControls.png)
 
 ### 7.6. Component Bộ từ vựng
 
-[Danh sách bộ từ vựng](imagesbt09/06_DeckCard.png)
+![Danh sách bộ từ vựng](imagesbt09/06_DeckCard.png)
 
 ### 7.7. Màn hình Tổng kết kết quả
 
-[Kết quả học tập](imagesbt09/07_ResultSummary.png)
+![Kết quả học tập](imagesbt09/07_ResultSummary.png)
 
 ### 7.8. Hiệu ứng Pháo giấy
 
-[Hiệu ứng pháo giấy khi hoàn thành](imagesbt09/08_Confetti.png)
+![Hiệu ứng pháo giấy khi hoàn thành](imagesbt09/08_Confetti.png)
