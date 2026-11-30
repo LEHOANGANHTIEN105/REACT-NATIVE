@@ -187,4 +187,4 @@ Sử dụng Image và Text để hiển thị ảnh đại diện, tên người
 
 ### 7.9. Các màn hình phụ
 
-![OtherScreens](imagesbt08/09_OtherScreens.png)
+![OtherScreens](imagesbt08/09_OtherScreens.jpg)
