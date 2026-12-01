@@ -259,10 +259,14 @@ const styles = StyleSheet.create({
 
 ## 7. Hình ảnh giao diện Responsive
 
-### 7.1. Giao diện 2 cột
+### 7.1. Giao diện 1 cột
 
-![Giao diện 2 cột](images/05_GiaoDien_2Cot.png)
+![Giao diện 1 cột](images/05_GiaoDien_1Cot.png)
 
-### 7.2. Giao diện 3 cột
+### 7.2. Giao diện 2 cột
 
-![Giao diện 3 cột](images/06_GiaoDien_3Cot.png)
+![Giao diện 2 cột](images/06_GiaoDien_2Cot.png)
+
+### 7.3. Giao diện 3 cột
+
+![Giao diện 3 cột](images/07_GiaoDien_3Cot.png)
