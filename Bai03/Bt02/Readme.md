@@ -4,57 +4,103 @@
 
 https://snack.expo.dev/@anhtien_105/clipboardapp
 
-## 2. Các chức năng của ứng dụng
+## 2. Cấu trúc thư mục
 
-- Nhập nội dung văn bản.
+```text
+Bt02/
+│
+├── App.js
+│
+├── components/
+│   ├── Header.js
+│   ├── InputSection.js
+│   ├── ActionButton.js
+│   ├── ResultSection.js
+│   └── NotificationModal.js
+```
+
+## 3. Các chức năng của ứng dụng
+
+- Nhập nội dung văn bản bằng TextInput.
 - Sao chép nội dung vào Clipboard.
 - Dán nội dung từ Clipboard.
 - Xóa nội dung đã nhập và nội dung đã dán.
 - Hiển thị số ký tự đang nhập.
 - Tự động ẩn bàn phím sau khi sao chép.
-- Kiểm tra trường hợp chưa nhập nội dung.
+- Kiểm tra trường hợp người dùng chưa nhập nội dung.
 - Hiển thị thông báo sau mỗi thao tác.
 
-## 3. Các thành phần sử dụng
+## 4. Các component sử dụng
 
-| Thành phần | Chức năng |
-|---|---|
-| View | Hiển thị giao diện |
-| Text | Hiển thị văn bản |
-| TextInput | Nhập nội dung |
-| TouchableOpacity | Tạo nút chức năng |
-| useState | Quản lý trạng thái |
-| Keyboard | Ẩn bàn phím |
-| Clipboard | Sao chép và dán văn bản |
-| Modal / View | Hiển thị thông báo |
+### 4.1. Header
 
-## 4. Các đoạn code chính
+- Hiển thị tiêu đề Clipboard App.
+- Sử dụng Text để hiển thị tiêu đề.
+- Màu chữ xanh dương.
 
-### 4.1. Import thư viện
+**File:** `components/Header.js`
+
+### 4.2. InputSection
+
+- Hiển thị ô nhập văn bản.
+- Cho phép người dùng nhập nội dung.
+- Cập nhật nội dung thông qua onChangeText.
+- Hiển thị số ký tự bằng thuộc tính length.
+
+**File:** `components/InputSection.js`
+
+### 4.3. ActionButton
+
+- Tạo các nút chức năng.
+- Sử dụng TouchableOpacity.
+- Gồm ba nút Sao chép, Dán và Xóa.
+- Có màu sắc riêng cho từng nút.
+
+**File:** `components/ActionButton.js`
+
+### 4.4. ResultSection
+
+- Hiển thị nội dung được dán từ Clipboard.
+- Hiển thị thông báo mặc định khi chưa có nội dung.
+
+**File:** `components/ResultSection.js`
+
+### 4.5. NotificationModal
+
+- Hiển thị hộp thoại thông báo.
+- Hiển thị nội dung thông báo tương ứng với từng thao tác.
+- Có nút OK để đóng thông báo.
+
+**File:** `components/NotificationModal.js`
+
+## 5. Các đoạn code chính
+
+### 5.1. Import thư viện
 
     import React, { useState } from 'react';
-
+    
     import {
-
-      View, Text, TextInput, Keyboard, TouchableOpacity
-  
+    
+      View, Keyboard
+      
     } from 'react-native';
 
+    
     import * as Clipboard from 'expo-clipboard';
 
-### 4.2. Khai báo State
+### 5.2. Khai báo State
 
 Sử dụng useState để quản lý nội dung nhập, nội dung được dán, thông báo và nội dung đã sao chép.
 
     const [text, setText] = useState('');
-
+    
     const [result, setResult] = useState('');
-
+    
     const [thongBao, setThongBao] = useState('');
-
+    
     const [copiedText, setCopiedText] = useState('');
 
-### 4.3. Hàm hiển thị thông báo
+### 5.3. Hàm hiển thị thông báo
 
     const baoLoi = (noidung) => {
     
@@ -62,9 +108,9 @@ Sử dụng useState để quản lý nội dung nhập, nội dung được dá
       
     };
 
-### 4.4. Chức năng sao chép
+### 5.4. Chức năng sao chép
 
-Kiểm tra nội dung nhập, lưu nội dung và thực hiện sao chép vào Clipboard. Sau khi sao chép, bàn phím tự động ẩn và thông báo được hiển thị.
+Kiểm tra nội dung nhập, sao chép văn bản vào Clipboard và tự động ẩn bàn phím.
 
     const saoChep = async () => {
     
@@ -75,10 +121,10 @@ Kiểm tra nội dung nhập, lưu nội dung và thực hiện sao chép vào C
         return;
         
       }
-
+    
     
       setCopiedText(text);
-
+    
     
       try {
       
@@ -89,7 +135,7 @@ Kiểm tra nội dung nhập, lưu nội dung và thực hiện sao chép vào C
         // Vẫn lưu nội dung để sử dụng trong ứng dụng
         
       }
-
+    
     
       Keyboard.dismiss();
       
@@ -97,9 +143,9 @@ Kiểm tra nội dung nhập, lưu nội dung và thực hiện sao chép vào C
       
     };
 
-### 4.5. Chức năng dán
+### 5.5. Chức năng dán
 
-Lấy nội dung từ Clipboard. Nếu không đọc được Clipboard thì sử dụng nội dung đã sao chép được lưu trong ứng dụng.
+Đọc nội dung từ Clipboard. Nếu không đọc được Clipboard thì sử dụng nội dung đã sao chép được lưu trong ứng dụng.
 
     const dan = async () => {
     
@@ -138,9 +184,7 @@ Lấy nội dung từ Clipboard. Nếu không đọc được Clipboard thì s�
       
     };
 
-### 4.6. Chức năng xóa
-
-Xóa nội dung đã nhập, nội dung được dán và nội dung đã sao chép trong ứng dụng.
+### 5.6. Chức năng xóa
 
     const xoa = () => {
     
@@ -156,105 +200,108 @@ Xóa nội dung đã nhập, nội dung được dán và nội dung đã sao ch
       
     };
 
-### 4.7. Ô nhập nội dung
-
-Sử dụng TextInput để nhập văn bản và onChangeText để cập nhật nội dung.
-
-    <TextInput
-    
-      multiline
-      
-      value={text}
-      
-      onChangeText={setText}
-      
-      placeholder="Nhập văn bản..."
-      
-    />
-
-### 4.8. Hiển thị số ký tự
-
-Sử dụng thuộc tính length để đếm số ký tự đang nhập.
+### 5.7. Hiển thị số ký tự
 
     <Text>Số ký tự: {text.length}</Text>
 
-### 4.9. Các nút chức năng
+### 5.8. Sử dụng component trong App.js
 
-Sử dụng TouchableOpacity để tạo ba nút Sao chép, Dán và Xóa.
+    <Header />
 
-    <TouchableOpacity onPress={saoChep}>
     
-      <Text>Sao chép</Text>
+    <InputSection
+    
+      text={text}
       
-    </TouchableOpacity>
-
-    
-    <TouchableOpacity onPress={dan}>
-    
-      <Text>Dán</Text>
+      setText={setText}
       
-    </TouchableOpacity>
+    />
 
     
-    <TouchableOpacity onPress={xoa}>
+    <ActionButton
     
-      <Text>Xóa</Text>
+      title="Sao chép"
       
-    </TouchableOpacity>
-
-### 4.10. Hiển thị nội dung được dán
-
-    <Text style={{ marginTop: 10 }}>
-    
-      {result || 'Chưa có nội dung'}
+      color="#2563EB"
       
-    </Text>
-
-### 4.11. Hiển thị thông báo
-
-Sử dụng điều kiện thongBao !== '' để hiển thị hộp thông báo. Nút OK dùng để đóng thông báo.
-
-    {thongBao !== '' && (
-    
-      <View>
+      onPress={saoChep}
       
-        <Text>Thông báo</Text>
+    />
 
     
-        <Text>{thongBao}</Text>
-
+    <ActionButton
     
-        <TouchableOpacity
-        
-          onPress={() => setThongBao('')}
-          
-        >
-          <Text>OK</Text>
-          
-        </TouchableOpacity>
-        
-      </View>
+      title="Dán"
       
-    )}
+      color="#16A34A"
+      
+      onPress={dan}
+      
+    />
 
-## 5. Hình ảnh giao diện ứng dụng
+    
+    <ActionButton
+    
+      title="Xóa"
+      
+      color="#EF4444"
+      
+      onPress={xoa}
+      
+    />
 
-### Hình 1: Giao diện chính
+    
+    <ResultSection result={result} />
 
-![Giao diện chính](images/01_GiaoDien.png)
+    
+    <NotificationModal
+    
+      thongBao={thongBao}
+      
+      dongThongBao={() => setThongBao('')}
+      
+    />
 
-### Hình 2: Chức năng sao chép
+## 6. Hình ảnh giao diện và các component
 
-![Sao chép](images/02_SaoChep.png)
+### 6.1. Giao diện chính
 
-### Hình 3: Chức năng dán
+![Giao diện chính](images/01_GiaoDienChinh.png)
 
-![Dán](images/03_Dan.png)
+### 6.2. Component Header
 
-### Hình 4: Chức năng xóa
+![Header](images/02_Header.png)
 
-![Xóa](images/04_Xoa.png)
+### 6.3. Component InputSection
 
-### Hình 5: Kiểm tra nội dung trống
+![InputSection](images/03_InputSection.png)
 
-![Kiểm tra nội dung trống](images/05_KiemTraRong.png)
+### 6.4. Component ActionButton
+
+![ActionButton](images/04_ActionButton.png)
+
+### 6.5. Component ResultSection
+
+![ResultSection](images/05_ResultSection.png)
+
+### 6.6. Component NotificationModal
+
+![NotificationModal](images/06_NotificationModal.png)
+
+## 7. Hình ảnh các chức năng
+
+### 7.1. Chức năng sao chép
+
+![Sao chép](images/07_SaoChep.png)
+
+### 7.2. Chức năng dán
+
+![Dán](images/08_Dan.png)
+
+### 7.3. Chức năng xóa
+
+![Xóa](images/09_Xoa.png)
+
+### 7.4. Kiểm tra nội dung trống
+
+![Kiểm tra nội dung trống](images/10_KiemTraRong.png)
