@@ -43,8 +43,11 @@ import * as Clipboard from 'expo-clipboard';
 Sử dụng useState để quản lý nội dung nhập, nội dung được dán, thông báo và nội dung đã sao chép.
 
 const [text, setText] = useState('');
+
 const [result, setResult] = useState('');
+
 const [thongBao, setThongBao] = useState('');
+
 const [copiedText, setCopiedText] = useState('');
 
 ### 4.3. Hàm hiển thị thông báo
