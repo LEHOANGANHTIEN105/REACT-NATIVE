@@ -1,4 +1,4 @@
-# BÀI TẬP 03: ỨNG DỤNG RESPONSIVE PEACH STORE
+# BÀI TẬP 03. ỨNG DỤNG NHẬN DIỆN KÍCH THƯỚC MÀN HÌNH
 
 ## 1. Link ứng dụng Expo
 
