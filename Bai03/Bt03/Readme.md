@@ -243,11 +243,11 @@ const styles = StyleSheet.create({
 
 ### 6.1. Giao diện chính
 
-![Giao diện chính](images/01_GiaoDienChinh.png)
+![Giao diện chính](images/01_GiaoDienChinh.jpg)
 
 ### 6.2. Thông tin vùng hiển thị
 
-![Thông tin màn hình](images/02_ThongTinManHinh.jpg)
+![Thông tin màn hình](images/02_ThongTinManHinh.png)
 
 ### 6.3. Danh sách 6 sản phẩm
 
