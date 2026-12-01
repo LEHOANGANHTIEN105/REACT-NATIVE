@@ -241,20 +241,20 @@ Sử dụng điều kiện thongBao !== '' để hiển thị hộp thông báo.
 
 ### Hình 1: Giao diện chính
 
-![Giao diện chính](01_GiaoDien.png)
+![Giao diện chính](images/01_GiaoDien.png)
 
 ### Hình 2: Chức năng sao chép
 
-![Sao chép](02_SaoChep.png)
+![Sao chép](images/02_SaoChep.png)
 
 ### Hình 3: Chức năng dán
 
-![Dán](03_Dan.png)
+![Dán](images/03_Dan.png)
 
 ### Hình 4: Chức năng xóa
 
-![Xóa](04_Xoa.png)
+![Xóa](images/04_Xoa.png)
 
 ### Hình 5: Kiểm tra nội dung trống
 
-![Kiểm tra nội dung trống](05_KiemTraRong.png)
+![Kiểm tra nội dung trống](images/05_KiemTraRong.png)
