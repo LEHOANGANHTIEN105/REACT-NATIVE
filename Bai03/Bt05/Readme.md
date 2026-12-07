@@ -1,4 +1,4 @@
-# BÀI TẬP 05 – ỨNG DỤNG THEO DÕI TRẠNG THÁI THIẾT BỊ
+# BÀI TẬP 05 – ỨNG DỤNG GIÁM SÁT TRẠNG THÁI THIẾT BỊ
 
 ## 1. Link ứng dụng Expo
 
