@@ -1,4 +1,4 @@
-# BÀI TẬP 04 – XÂY DỰNG ỨNG DỤNG HỒ SƠ CÁ NHÂN
+# BÀI TẬP 04 – ỨNG DỤNG HỒ SƠ CÁ NHÂN
 
 ## 1. Link ứng dụng Expo
 
