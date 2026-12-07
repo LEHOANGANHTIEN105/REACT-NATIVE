@@ -144,15 +144,15 @@ Các hình ảnh minh họa được lưu trong thư mục `images`.
 
 - Giao diện theo dõi hành trình.
 
-![Component StatisticCard](images/03-journey.png)
+![Component StatisticCard](images/03-journey.jpg)
 
 - Giao diện lịch sử hành trình.
 
-![Component HistoryItem](images/04-history.png)
+![Component HistoryItem](images/04-history.jpg)
 
 - Thông báo yêu cầu cấp quyền vị trí.
 
-![Màn hình cấp quyền vị trí](images/05-permission.png)
+![Màn hình cấp quyền vị trí](images/05-permission.jpg)
 
 
 ## 7. Kết luận
