@@ -1,4 +1,4 @@
-# BÀI TẬP 06 – XÂY DỤNG ỨNG DỤNG QUẢN LÝ GHI CHÚ OFFLINE 
+# BÀI TẬP 06 – XÂY DỰNG ỨNG DỤNG QUẢN LÝ GHI CHÚ OFFLINE 
 
 ## 1. Link ứng dụng Expo
 
