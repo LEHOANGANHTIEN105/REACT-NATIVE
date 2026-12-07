@@ -51,26 +51,26 @@ https://snack.expo.dev/@anhtien_105/offlinenoteapp
 - Hiển thị tên ứng dụng OfflineNoteApp.
 - Bố trí biểu tượng và tiêu đề.
 
-**Hình ảnh:** `01-header.png`
+![Component Header](images/01-header.png)
 
 ### 5.3. Component SearchBar
 - Thêm ô tìm kiếm ghi chú.
 - Tìm kiếm theo tiêu đề và nội dung.
 
-**Hình ảnh:** `02-searchbar.png`
+![Component SearchBar](images/02-searchbar.png)
 
 ### 5.4. Component CategoryFilter
 - Hiển thị các danh mục ghi chú.
 - Lọc ghi chú theo danh mục được chọn.
 
-**Hình ảnh:** `03-category-filter.png`
+![Component CategoryFilter](images/03-category-filter.png)
 
 ### 5.5. Component NoteCard
 - Hiển thị tiêu đề, nội dung và danh mục.
 - Hỗ trợ đánh dấu quan trọng.
 - Hỗ trợ thao tác vuốt trái và vuốt phải.
 
-**Hình ảnh:** `04-note-card.png`
+![Component NoteCard](images/04-note-card.png)
 
 ### 5.6. Component EditNoteScreen
 - Nhập tiêu đề và nội dung ghi chú.
@@ -78,26 +78,38 @@ https://snack.expo.dev/@anhtien_105/offlinenoteapp
 - Sao chép và dán nội dung.
 - Lưu ghi chú.
 
-**Hình ảnh:** `05-edit-note.png`
+![Component EditNoteScreen](images/05-edit-note.png)
 
 ### 5.7. Component EmptyState
 - Hiển thị thông báo khi danh sách chưa có ghi chú.
 
-**Hình ảnh:** `06-empty-state.png`
+![Component EmptyState](images/06-empty-state.png)
 
 ## 6. Hình ảnh kết quả ứng dụng
 
-**Hình 1:** Màn hình chính – `07-home-screen.png`
+**Hình 1:** Màn hình chính 
 
-**Hình 2:** Màn hình thêm ghi chú – `08-add-note.png`
+![Màn hình chính](images/07-home-screen.png)
 
-**Hình 3:** Màn hình chỉnh sửa ghi chú – `09-edit-note.png`
+**Hình 2:** Màn hình thêm ghi chú 
 
-**Hình 4:** Chức năng tìm kiếm – `10-search-note.png`
+![Màn hình thêm ghi chú](images/08-add-note.png)
 
-**Hình 5:** Chức năng xác nhận xóa – `11-delete-confirm.png`
+**Hình 3:** Màn hình chỉnh sửa ghi chú 
 
-**Hình 6:** Chức năng đánh dấu quan trọng – `12-important-note.png`
+![Màn hình chỉnh sửa ghi chú](images/09-edit-note.png)
+
+**Hình 4:** Chức năng tìm kiếm 
+
+![Chức năng tìm kiếm](images/10-search-note.png)
+
+**Hình 5:** Chức năng xác nhận xóa 
+
+![Chức năng xác nhận xóa](images/11-delete-confirm.png)
+
+**Hình 6:** Chức năng đánh dấu quan trọng 
+
+![Chức năng đánh dấu quan trọng](images/12-important-note.png)
 
 ## 7. Kết luận
 
