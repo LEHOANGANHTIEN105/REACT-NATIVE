@@ -34,22 +34,16 @@ https://snack.expo.dev/@anhtien_105/gpsapp
 - Hiển thị trạng thái hành trình.
 - Thiết kế giao diện đơn giản, dễ sử dụng.
 
-**Hình ảnh:** `images/01-home.png`
-
 ### 4.2. LocationCard
 
 - Hiển thị vĩ độ và kinh độ.
 - Hiển thị độ chính xác GPS.
 - Hiển thị thời gian cập nhật vị trí.
 
-**Hình ảnh:** `images/02-location.png`
-
 ### 4.3. StatisticCard
 
 - Hiển thị tổng quãng đường di chuyển.
 - Cập nhật số liệu trong quá trình theo dõi.
-
-**Hình ảnh:** `images/03-journey.png`
 
 ### 4.4. JourneyCard
 
@@ -57,23 +51,17 @@ https://snack.expo.dev/@anhtien_105/gpsapp
 - Cho phép bắt đầu và kết thúc hành trình.
 - Hiển thị thông tin theo dõi.
 
-**Hình ảnh:** `images/03-journey.png`
-
 ### 4.5. HistoryItem
 
 - Hiển thị thông tin các hành trình đã lưu.
 - Cho phép sao chép thông tin.
 - Cho phép xóa hành trình.
 
-**Hình ảnh:** `images/04-history.png`
-
 ### 4.6. Màn hình cấp quyền vị trí
 
 - Yêu cầu người dùng cấp quyền truy cập vị trí khi mở ứng dụng.
 - Thông báo khi người dùng chưa cấp quyền.
 - Hỗ trợ mở cài đặt thiết bị.
-
-**Hình ảnh:** `images/05-permission.png`
 
 ## 5. Các đoạn code quan trọng
 
@@ -147,10 +135,25 @@ const success = await saveHistory(newHistory);
 Các hình ảnh minh họa được lưu trong thư mục `images`.
 
 - Giao diện trang chủ.
+
+![Component Header](images/01-home.png)
+
 - Thông tin vị trí GPS.
+
+![Component LocationCard](images/02-location.png)
+
 - Giao diện theo dõi hành trình.
+
+![Component StatisticCard](images/03-journey.png)
+
 - Giao diện lịch sử hành trình.
+
+![Component HistoryItem](images/04-history.png)
+
 - Thông báo yêu cầu cấp quyền vị trí.
+
+![Màn hình cấp quyền vị trí](images/05-permission.png)
+
 
 ## 7. Kết luận
 
