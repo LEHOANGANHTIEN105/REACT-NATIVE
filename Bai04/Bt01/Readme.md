@@ -30,7 +30,7 @@ Cách sử dụng:
 
 <Header colors={colors} />
 
-**Hình ảnh:** `images/01-home.png`
+![Component Header](images/01-home.jpg)
 
 ### 4.2. ProfileSection
 
@@ -54,7 +54,7 @@ Cách sử dụng:
 />
 ```
 
-**Hình ảnh:** `images/02-profile.png`
+![Component ProfileSection](images/02-profile.jpg)
 
 ### 4.3. SettingItem
 
@@ -85,7 +85,7 @@ Cách sử dụng:
 />
 ```
 
-**Hình ảnh:** `images/03-language-font.png`
+![Component SettingItem](images/03-language-font.jpg)
 
 ### 4.4. ThemeSwitch
 
@@ -111,9 +111,9 @@ Cách sử dụng:
 />
 ```
 
-**Hình ảnh:** `images/04-dark-mode.png`
+![Component SettingItem](images/04-dark-mode.jpg)
 
-**Hình ảnh:** `images/05-notification.png`
+![Component SettingItem](images/05-notification.jpg)
 
 ### 4.5. ResetModal
 
@@ -132,9 +132,9 @@ Cách sử dụng:
 />
 ```
 
-**Hình ảnh:** `images/06-reset-confirm.png`
+![Component ResetModal](images/06-reset-confirm.jpg)
 
-**Hình ảnh:** `images/07-reset-success.png`
+![Component ResetModal](images/07-reset-success.jpg)
 
 ## 5. Lưu trữ dữ liệu bằng AsyncStorage
 
