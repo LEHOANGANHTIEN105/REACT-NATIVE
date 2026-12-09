@@ -1,393 +1,177 @@
-# BÀI TẬP 02 – ỨNG DỤNG NHẬT KÝ ĐIỆN TỬ (MY DIARY)
+# BÀI TẬP 02 – ỨNG DỤNG SỔ TAY CÁ NHÂN (MY NOTEBOOK)
 
 ## 1. Link ứng dụng Expo
 
-[My Diary – Nhật ký điện tử](https://snack.expo.dev/)
+https://snack.expo.dev/@anhtien_105/notebookapp
 
-*Thay đường dẫn trên bằng link Expo Snack thực tế của ứng dụng.*
+## 2. Các chức năng chính
 
-## 2. Giới thiệu ứng dụng
-
-My Diary là ứng dụng nhật ký điện tử được xây dựng bằng React Native và Expo. Ứng dụng cho phép người dùng tạo, chỉnh sửa, xóa, tìm kiếm và quản lý các ghi chú cá nhân theo từng danh mục.
-
-Dữ liệu nhật ký được lưu trữ trong tệp `notes.json` bằng thư viện `expo-file-system`. Ứng dụng hỗ trợ sao lưu, khôi phục dữ liệu và tự động đọc dữ liệu khi khởi động.
-
-## 3. Các chức năng chính
-
-- Thêm ghi chú mới.
-- Chỉnh sửa nội dung ghi chú.
-- Xóa ghi chú.
-- Tìm kiếm ghi chú theo tiêu đề và nội dung.
-- Phân loại ghi chú theo danh mục.
-- Hiển thị danh sách ghi chú bằng FlatList.
-- Hiển thị số lượng ghi chú theo từng danh mục.
-- Hiển thị ngày cập nhật của ghi chú.
-- Lưu dữ liệu vào tệp `notes.json`.
+- Thêm nhật ký mới.
+- Chỉnh sửa nhật ký đã tạo.
+- Xóa nhật ký và xác nhận trước khi xóa.
+- Tìm kiếm nhật ký theo tiêu đề và nội dung.
+- Phân loại nhật ký theo danh mục.
+- Hiển thị danh sách nhật ký bằng FlatList.
+- Lưu dữ liệu nhật ký vào file `notes.json`.
 - Tự động đọc dữ liệu khi mở ứng dụng.
-- Sao lưu dữ liệu vào tệp `backup_notes.json`.
+- Sao lưu dữ liệu vào file `backup_notes.json`.
 - Khôi phục dữ liệu từ bản sao lưu.
 - Xóa toàn bộ dữ liệu nhật ký.
-- Xử lý trường hợp tệp không tồn tại hoặc dữ liệu không hợp lệ.
-- Hiển thị thông báo khi thêm, sửa, xóa, sao lưu và khôi phục dữ liệu.
+- Thống kê số lượng nhật ký theo từng danh mục.
+- Xử lý trường hợp file dữ liệu không tồn tại hoặc dữ liệu không hợp lệ.
 
-## 4. Các thành phần (Components)
+## 3. Các thư viện và API sử dụng
 
-### 4.1. Header
+- `expo-file-system`: Đọc, ghi và quản lý file dữ liệu.
+- `FlatList`: Hiển thị danh sách nhật ký.
+- `useState`: Quản lý trạng thái ứng dụng.
+- `useEffect`: Tải dữ liệu khi mở ứng dụng.
+- `Alert`: Hiển thị thông báo và xác nhận thao tác.
+- `Modal`: Hiển thị biểu mẫu thêm, sửa và quản lý dữ liệu.
+- `StyleSheet`: Thiết kế giao diện ứng dụng.
+
+## 4. Các component trong ứng dụng
+
+| Component | Chức năng |
+|---|---|
+| Header | Hiển thị tiêu đề ứng dụng |
+| SummaryCard | Hiển thị tổng quan số lượng nhật ký |
+| CategoryFilter | Lọc nhật ký theo danh mục |
+| SearchBar | Tìm kiếm nhật ký |
+| NoteCard | Hiển thị thông tin từng nhật ký |
+| EmptyState | Hiển thị khi chưa có nhật ký |
+| NoteFormModal | Form thêm và chỉnh sửa nhật ký |
+| BackupModal | Sao lưu, khôi phục và xóa dữ liệu |
+| HomeScreen | Màn hình danh sách nhật ký |
+| StatisticsScreen | Màn hình thống kê nhật ký |
+
+## 5. Thay đổi giao diện và mã nguồn
+
+### 5.1. Giao diện tổng thể
+
+- Sử dụng tông màu xanh dương nhạt kết hợp màu kem.
+- Thiết kế giao diện đơn giản, hiện đại và dễ sử dụng.
+- Bố trí các thành phần rõ ràng.
+- Sử dụng biểu tượng để giúp người dùng dễ nhận biết chức năng.
+- Thiết kế giao diện phù hợp với màn hình điện thoại.
+
+![Giao diện tổng thể](images/giao-dien-tong-the.jpg)
+
+### 5.2. Component Header
 
 - Hiển thị tên ứng dụng My Diary.
-- Hiển thị biểu tượng nhật ký.
-- Giới thiệu ứng dụng.
-- Thiết kế giao diện theo tông màu xanh nhẹ nhàng.
+- Bố trí tiêu đề và biểu tượng nhật ký.
+- Tạo giao diện thân thiện với người dùng.
 
-Cách sử dụng:
+![Component Header](images/01-header.jpg)
 
-```jsx
-<Header />
-```
+### 5.3. Component SummaryCard
 
-![Component Header](images/01-home.png)
+- Hiển thị tổng số nhật ký.
+- Giúp người dùng theo dõi số lượng ghi chú hiện có.
+- Trình bày thông tin tổng quan trên màn hình chính.
 
-### 4.2. SummaryCard
+![Component SummaryCard](images/02-summary.jpg)
 
-- Hiển thị tổng số ghi chú hiện có.
-- Cập nhật số lượng khi thêm hoặc xóa ghi chú.
-- Giúp người dùng theo dõi số trang nhật ký đã viết.
+### 5.4. Component CategoryFilter
 
-Cách sử dụng:
+- Hiển thị các danh mục nhật ký.
+- Lọc nhật ký theo danh mục được chọn.
+- Các danh mục gồm: Học tập, Công việc, Cá nhân, Cảm xúc, Kỷ niệm và Khác.
 
-```jsx
-<SummaryCard
-  total={notes.length}
-/>
-```
+![Component CategoryFilter](images/03-category-filter.png)
 
-![Component SummaryCard](images/02-summary.png)
+### 5.5. Component SearchBar
 
-### 4.3. CategoryFilter
+- Thêm ô tìm kiếm nhật ký.
+- Tìm kiếm theo tiêu đề và nội dung.
+- Hiển thị danh sách kết quả phù hợp với từ khóa.
 
-- Hiển thị danh sách danh mục ghi chú.
-- Cho phép lọc ghi chú theo danh mục.
-- Hiển thị biểu tượng riêng cho từng danh mục.
-- Hỗ trợ danh mục Tất cả, Học tập, Công việc, Cá nhân, Cảm xúc, Kỷ niệm và Khác.
+![Component SearchBar](images/04-searchbar.jpg)
 
-Cách sử dụng:
+### 5.6. Component NoteCard
 
-```jsx
-<CategoryFilter
-  selectedCategory={selectedCategory}
-  onSelect={setSelectedCategory}
-/>
-```
+- Hiển thị tiêu đề nhật ký.
+- Hiển thị nội dung và danh mục.
+- Hiển thị ngày cập nhật.
+- Bố trí chức năng chỉnh sửa và xóa nhật ký.
 
-![Component CategoryFilter](images/03-category.png)
+![Component NoteCard](images/05-note-card.jpg)
 
-### 4.4. SearchBar
+### 5.7. Component NoteFormModal
 
-- Nhập từ khóa tìm kiếm.
-- Tìm kiếm theo tiêu đề ghi chú.
-- Tìm kiếm theo nội dung ghi chú.
-- Cập nhật danh sách kết quả theo từ khóa.
+- Nhập tiêu đề nhật ký.
+- Nhập nội dung nhật ký.
+- Lựa chọn danh mục.
+- Hỗ trợ thêm nhật ký mới và chỉnh sửa nhật ký đã có.
+- Lưu thông tin nhật ký vào bộ nhớ thiết bị.
 
-Cách sử dụng:
+![Component NoteFormModal](images/06-note-form.jpg)
 
-```jsx
-<SearchBar
-  value={search}
-  onChangeText={setSearch}
-/>
-```
+### 5.8. Component EmptyState
 
-![Component SearchBar](images/04-search.png)
+- Hiển thị thông báo khi danh sách chưa có nhật ký.
+- Giúp giao diện không bị trống khi chưa có dữ liệu.
 
-### 4.5. NoteCard
+![Component EmptyState](images/07-empty-state.jpg)
 
-- Hiển thị thông tin từng ghi chú.
-- Hiển thị tiêu đề và nội dung.
-- Hiển thị danh mục và ngày cập nhật.
-- Có nút chỉnh sửa và xóa ghi chú.
+### 5.9. Component BackupModal
 
-Cách sử dụng:
+- Sao lưu dữ liệu nhật ký.
+- Khôi phục dữ liệu từ file sao lưu.
+- Xóa toàn bộ dữ liệu nhật ký.
+- Hiển thị các lựa chọn quản lý dữ liệu.
 
-```jsx
-<NoteCard
-  note={item}
-  onEdit={() => onEdit(item)}
-  onDelete={() => onDelete(item.id)}
-/>
-```
+![Component BackupModal](images/08-backup-modal.jpg)
 
-![Component NoteCard](images/05-note-card.png)
+### 5.10. Component StatisticsScreen
 
-### 4.6. NoteFormModal
+- Hiển thị tổng số nhật ký.
+- Thống kê số lượng nhật ký theo từng danh mục.
+- Hiển thị tỷ lệ nhật ký của từng danh mục.
+- Giúp người dùng theo dõi và quản lý nhật ký thuận tiện hơn.
 
-- Hiển thị biểu mẫu thêm ghi chú.
-- Cho phép nhập tiêu đề và nội dung.
-- Cho phép chọn danh mục.
-- Tự động tạo mã ghi chú.
-- Hiển thị ngày tạo và ngày cập nhật.
-- Hỗ trợ chỉnh sửa ghi chú đã có.
-- Kiểm tra dữ liệu trước khi lưu.
+![Component StatisticsScreen](images/09-statistics.jpg)
 
-Cách sử dụng:
+## 6. Hình ảnh kết quả ứng dụng
 
-```jsx
-<NoteFormModal
-  visible={formVisible}
-  note={editingNote}
-  onSave={handleSaveNote}
-  onClose={() => {
-    setFormVisible(false);
-    setEditingNote(null);
-  }}
-/>
-```
+**Hình 1: Màn hình chính**
 
-![Component NoteFormModal](images/06-add-note.png)
+![Màn hình chính](images/10-home-screen.jpg)
 
-![Component NoteFormModal](images/07-edit-note.png)
+**Hình 2: Màn hình thêm nhật ký**
 
-### 4.7. EmptyState
+![Màn hình thêm nhật ký](images/11-add-note.jpg)
 
-- Hiển thị thông báo khi chưa có ghi chú.
-- Hiển thị nội dung phù hợp khi tìm kiếm không có kết quả.
-- Hướng dẫn người dùng tạo ghi chú mới.
+**Hình 3: Màn hình chỉnh sửa nhật ký**
 
-Cách sử dụng:
+![Màn hình chỉnh sửa nhật ký](images/12-edit-note.jpg)
 
-```jsx
-<EmptyState
-  searching={isSearching}
-/>
-```
+**Hình 4: Chức năng tìm kiếm nhật ký**
 
-![Component EmptyState](images/08-empty-state.png)
+![Chức năng tìm kiếm](images/13-search-note.jpg)
 
-### 4.8. BackupModal
+**Hình 5: Chức năng lọc theo danh mục**
 
-- Hiển thị các chức năng quản lý dữ liệu.
-- Cho phép sao lưu ghi chú.
-- Cho phép khôi phục dữ liệu từ bản sao lưu.
-- Cho phép xóa toàn bộ ghi chú.
-- Hiển thị hộp thoại xác nhận trước khi xóa dữ liệu.
+![Lọc danh mục](images/14-filter-category.jpg)
 
-Cách sử dụng:
+**Hình 6: Chức năng xác nhận xóa nhật ký**
 
-```jsx
-<BackupModal
-  visible={backupVisible}
-  onClose={() => setBackupVisible(false)}
-  onBackup={handleBackup}
-  onRestore={handleRestore}
-  onClear={handleClearAll}
-/>
-```
+![Xác nhận xóa](images/15-delete-confirm.jpg)
 
-![Component BackupModal](images/09-backup.png)
+**Hình 7: Chức năng sao lưu dữ liệu**
 
-![Component BackupModal](images/10-restore.png)
+![Sao lưu dữ liệu](images/16-backup.jpg)
 
-### 4.9. StatisticsScreen
+**Hình 8: Chức năng khôi phục dữ liệu**
 
-- Hiển thị tổng số ghi chú.
-- Hiển thị số lượng danh mục đã sử dụng.
-- Xác định danh mục có nhiều ghi chú nhất.
-- Thống kê số lượng ghi chú theo từng danh mục.
-- Hiển thị tỷ lệ phần trăm bằng biểu đồ thanh.
-- Tự động cập nhật khi thêm hoặc xóa ghi chú.
-
-Cách sử dụng:
-
-```jsx
-<StatisticsScreen
-  notes={notes}
-  onBack={() => setShowStatistics(false)}
-/>
-```
-
-![Component StatisticsScreen](images/11-statistics.png)
-
-## 5. Lưu trữ dữ liệu bằng expo-file-system
-
-Ứng dụng sử dụng thư viện `expo-file-system` để lưu trữ dữ liệu nhật ký dưới dạng JSON.
-
-### 5.1. Tệp lưu trữ
-
-- `notes.json`: Lưu danh sách ghi chú chính.
-- `backup_notes.json`: Lưu dữ liệu sao lưu.
-
-Các tệp được lưu trong thư mục tài liệu của ứng dụng.
-
-### 5.2. Đọc dữ liệu khi khởi động
-
-```javascript
-useEffect(() => {
-  const initialize = async () => {
-    const data = await loadNotes();
-
-    if (data === null) {
-      setNotes([]);
-    } else {
-      setNotes(data);
-    }
-
-    setLoading(false);
-  };
-
-  initialize();
-}, []);
-```
-
-Ứng dụng tự động đọc dữ liệu từ `notes.json` khi khởi động. Nếu tệp chưa tồn tại hoặc dữ liệu không hợp lệ, ứng dụng xử lý và hiển thị thông báo phù hợp.
-
-### 5.3. Lưu dữ liệu
-
-```javascript
-const success = await saveNotes(updatedNotes);
-
-if (success) {
-  setNotes(updatedNotes);
-}
-```
-
-Dữ liệu được cập nhật vào tệp `notes.json` sau khi người dùng thêm, sửa hoặc xóa ghi chú.
-
-### 5.4. Sao lưu dữ liệu
-
-```javascript
-const handleBackup = async () => {
-  const success = await backupNotes(notes);
-
-  if (success) {
-    Alert.alert(
-      'Thành công',
-      'Đã sao lưu nhật ký!'
-    );
-  } else {
-    Alert.alert(
-      'Lỗi',
-      'Không thể sao lưu dữ liệu!'
-    );
-  }
-};
-```
-
-Dữ liệu được sao chép vào tệp `backup_notes.json` để sử dụng khi cần khôi phục.
-
-### 5.5. Khôi phục dữ liệu
-
-```javascript
-const handleRestore = async () => {
-  const result = await restoreNotes();
-
-  if (!result.success) {
-    Alert.alert('Thông báo', result.message);
-    return;
-  }
-
-  setNotes(result.data);
-  setSearch('');
-  setSelectedCategory('Tất cả');
-
-  Alert.alert(
-    'Thành công',
-    'Đã khôi phục nhật ký!'
-  );
-};
-```
-
-Ứng dụng đọc dữ liệu từ tệp sao lưu và cập nhật lại danh sách ghi chú.
-
-### 5.6. Xóa toàn bộ dữ liệu
-
-```javascript
-const handleClearAll = async () => {
-  const success = await clearNotes();
-
-  if (success) {
-    setNotes([]);
-    setSearch('');
-    setSelectedCategory('Tất cả');
-
-    Alert.alert(
-      'Thành công',
-      'Đã xóa toàn bộ nhật ký!'
-    );
-  } else {
-    Alert.alert(
-      'Lỗi',
-      'Không thể xóa dữ liệu!'
-    );
-  }
-};
-```
-
-## 6. Thống kê số lượng ghi chú theo danh mục
-
-Ứng dụng hỗ trợ thống kê số lượng ghi chú trong từng danh mục.
-
-Các danh mục bao gồm:
-
-- Học tập.
-- Công việc.
-- Cá nhân.
-- Cảm xúc.
-- Kỷ niệm.
-- Khác.
-
-Ví dụ cách tính số lượng:
-
-```javascript
-const count = notes.filter(
-  (note) => note.category === category
-).length;
-```
-
-Tỷ lệ phần trăm được tính theo công thức:
-
-```javascript
-const percent =
-  totalNotes > 0
-    ? Math.round((count / totalNotes) * 100)
-    : 0;
-```
+![Khôi phục dữ liệu](images/17-restore.jpg)
 
 ## 7. Kiểm thử ứng dụng
 
-Ứng dụng được kiểm thử theo các nội dung sau:
+Ứng dụng được kiểm thử với các trường hợp sau:
 
-- Tạo ít nhất 10 ghi chú với nội dung và danh mục khác nhau.
-- Kiểm tra hiển thị danh sách bằng FlatList.
-- Kiểm tra chỉnh sửa thông tin ghi chú.
-- Kiểm tra xóa ghi chú.
-- Kiểm tra tìm kiếm theo tiêu đề và nội dung.
-- Kiểm tra lọc ghi chú theo danh mục.
-- Kiểm tra số lượng ghi chú theo từng danh mục.
-- Kiểm tra dữ liệu được lưu vào `notes.json`.
-- Đóng và mở lại ứng dụng để kiểm tra dữ liệu.
-- Thực hiện sao lưu dữ liệu vào `backup_notes.json`.
-- Xóa toàn bộ dữ liệu ghi chú.
-- Khôi phục dữ liệu từ bản sao lưu.
-- Kiểm tra dữ liệu sau khi khôi phục.
-- Kiểm tra trường hợp tệp không tồn tại hoặc dữ liệu JSON không hợp lệ.
-
-### Kết quả kiểm thử
-
-Ứng dụng đáp ứng các chức năng quản lý ghi chú, lưu trữ, sao lưu và khôi phục dữ liệu theo yêu cầu bài tập. 
-
-![Kết quả kiểm thử](images/12-test-result.png)
-
-## 9. Công nghệ và thư viện sử dụng
-
-- React Native.
-- Expo Snack.
-- JavaScript.
-- React Hooks: `useState`, `useEffect`.
-- FlatList.
-- expo-file-system.
-- @expo/vector-icons.
-
-## 10. Kết luận
-
-Ứng dụng My Diary đã xây dựng được giao diện nhật ký với các chức năng quản lý nhật ký cơ bản. Người dùng có thể thêm, sửa, xóa, tìm kiếm và phân loại nhật ký một cách thuận tiện.
-
-Bên cạnh đó, ứng dụng sử dụng `expo-file-system` để lưu dữ liệu vào tệp JSON, hỗ trợ sao lưu, khôi phục và xử lý các trường hợp dữ liệu không hợp lệ.
+- Thêm ít nhất 10 nhật ký.
+- Thực hiện sao lưu dữ liệu.
+- Xóa dữ liệu hiện tại.
+- Kiểm tra chức năng khôi phục.
