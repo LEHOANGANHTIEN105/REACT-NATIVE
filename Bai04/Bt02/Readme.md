@@ -55,7 +55,7 @@ https://snack.expo.dev/@anhtien_105/notebookapp
 - Sử dụng biểu tượng để giúp người dùng dễ nhận biết chức năng.
 - Thiết kế giao diện phù hợp với màn hình điện thoại.
 
-![Giao diện tổng thể])(img src="images/giao-dien-tong-the.jpg" width="300")
+<img src="images/giao-dien-tong-the.jpg" width="300">
 
 ### 5.2. Component Header
 
