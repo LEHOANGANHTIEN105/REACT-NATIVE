@@ -63,7 +63,7 @@ https://snack.expo.dev/@anhtien_105/notebookapp
 - Bố trí tiêu đề và biểu tượng nhật ký.
 - Tạo giao diện thân thiện với người dùng.
 
-![Component Header](images/01-header.jpg)
+<img src="images/01-header.jpg" width="500">
 
 ### 5.3. Component SummaryCard
 
@@ -71,7 +71,7 @@ https://snack.expo.dev/@anhtien_105/notebookapp
 - Giúp người dùng theo dõi số lượng ghi chú hiện có.
 - Trình bày thông tin tổng quan trên màn hình chính.
 
-![Component SummaryCard](images/02-summary.jpg)
+<img src="images/02-summary.jpg" width="500">
 
 ### 5.4. Component CategoryFilter
 
@@ -79,7 +79,7 @@ https://snack.expo.dev/@anhtien_105/notebookapp
 - Lọc nhật ký theo danh mục được chọn.
 - Các danh mục gồm: Học tập, Công việc, Cá nhân, Cảm xúc, Kỷ niệm và Khác.
 
-![Component CategoryFilter](images/03-category-filter.png)
+<img src="images/03-category-filter" width="500">
 
 ### 5.5. Component SearchBar
 
@@ -87,7 +87,7 @@ https://snack.expo.dev/@anhtien_105/notebookapp
 - Tìm kiếm theo tiêu đề và nội dung.
 - Hiển thị danh sách kết quả phù hợp với từ khóa.
 
-![Component SearchBar](images/04-searchbar.jpg)
+<img src="images/04-searchbar.jpg" width="500">
 
 ### 5.6. Component NoteCard
 
@@ -96,7 +96,7 @@ https://snack.expo.dev/@anhtien_105/notebookapp
 - Hiển thị ngày cập nhật.
 - Bố trí chức năng chỉnh sửa và xóa nhật ký.
 
-![Component NoteCard](images/05-note-card.jpg)
+<img src="images/05-note-card.jpg" width="500">
 
 ### 5.7. Component NoteFormModal
 
@@ -106,14 +106,14 @@ https://snack.expo.dev/@anhtien_105/notebookapp
 - Hỗ trợ thêm nhật ký mới và chỉnh sửa nhật ký đã có.
 - Lưu thông tin nhật ký vào bộ nhớ thiết bị.
 
-![Component NoteFormModal](images/06-note-form.jpg)
+<img src="images/06-note-form.jpg" width="500">
 
 ### 5.8. Component EmptyState
 
 - Hiển thị thông báo khi danh sách chưa có nhật ký.
 - Giúp giao diện không bị trống khi chưa có dữ liệu.
 
-![Component EmptyState](images/07-empty-state.jpg)
+<img src="images/07-empty-state.jpg" width="500">
 
 ### 5.9. Component BackupModal
 
@@ -122,7 +122,7 @@ https://snack.expo.dev/@anhtien_105/notebookapp
 - Xóa toàn bộ dữ liệu nhật ký.
 - Hiển thị các lựa chọn quản lý dữ liệu.
 
-![Component BackupModal](images/08-backup-modal.jpg)
+<img src="images/08-backup-modal.jpg" width="500">
 
 ### 5.10. Component StatisticsScreen
 
@@ -131,41 +131,41 @@ https://snack.expo.dev/@anhtien_105/notebookapp
 - Hiển thị tỷ lệ nhật ký của từng danh mục.
 - Giúp người dùng theo dõi và quản lý nhật ký thuận tiện hơn.
 
-![Component StatisticsScreen](images/09-statistics.jpg)
+<img src="images/09-statistics.jpg" width="500">
 
 ## 6. Hình ảnh kết quả ứng dụng
 
 **Hình 1: Màn hình chính**
 
-![Màn hình chính](images/10-home-screen.jpg)
+<img src="images/10-home-screen.jpg" width="500">
 
 **Hình 2: Màn hình thêm nhật ký**
 
-![Màn hình thêm nhật ký](images/11-add-note.jpg)
+<img src="images/11-add-note.jpg" width="500">
 
 **Hình 3: Màn hình chỉnh sửa nhật ký**
 
-![Màn hình chỉnh sửa nhật ký](images/12-edit-note.jpg)
+<img src="images/12-edit-note.jpg" width="500">
 
 **Hình 4: Chức năng tìm kiếm nhật ký**
 
-![Chức năng tìm kiếm](images/13-search-note.jpg)
+<img src="images/13-search-note.jpg" width="500">
 
 **Hình 5: Chức năng lọc theo danh mục**
 
-![Lọc danh mục](images/14-filter-category.jpg)
+<img src="images/14-filter-category.jpg" width="500">
 
 **Hình 6: Chức năng xác nhận xóa nhật ký**
 
-![Xác nhận xóa](images/15-delete-confirm.jpg)
+<img src="15-delete-confirm.jpg" width="500">
 
 **Hình 7: Chức năng sao lưu dữ liệu**
 
-![Sao lưu dữ liệu](images/16-backup.jpg)
+<img src="images/16-backup.jpg" width="500">
 
 **Hình 8: Chức năng khôi phục dữ liệu**
 
-![Khôi phục dữ liệu](images/17-restore.jpg)
+<img src="images/17-restore.jpg" width="500">
 
 ## 7. Kiểm thử ứng dụng
 
