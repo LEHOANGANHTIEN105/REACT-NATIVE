@@ -79,7 +79,7 @@ https://snack.expo.dev/@anhtien_105/notebookapp
 - Lọc nhật ký theo danh mục được chọn.
 - Các danh mục gồm: Học tập, Công việc, Cá nhân, Cảm xúc, Kỷ niệm và Khác.
 
-<img src="images/03-category-filter.jpg" width="500">
+<img src="images/03-category-filter.png" width="500">
 
 ### 5.5. Component SearchBar
 
