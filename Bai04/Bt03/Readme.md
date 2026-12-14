@@ -1,4 +1,4 @@
-# STUDENTAPP – ỨNG DỤNG QUẢN LÝ SINH VIÊN
+# BÀI TẬP 3. ỨNG DỤNG QUẢN LÝ SINH VIÊN (STUDENT MANAGER)
 
 ## 1. Link ứng dụng
 
