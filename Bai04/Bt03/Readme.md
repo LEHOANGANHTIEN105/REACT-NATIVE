@@ -96,7 +96,7 @@ export default function Header({
 
 **Hình ảnh giao diện:**
 
-<img src="images/05-header.png" width="500">
+<img src="images/05-header.jpg" width="500">
 
 ### 4.2. StudentCard.js – Thẻ thông tin sinh viên
 
@@ -191,7 +191,7 @@ export default function StudentCard({
 
 **Hình ảnh giao diện:**
 
-<img src="images/06-student-card.png" width="500">
+<img src="images/06-student-card.jpg" width="500">
 
 ### 4.3. ClassCard.js – Thẻ thông tin lớp học
 
@@ -267,7 +267,7 @@ export default function ClassCard({
 
 **Hình ảnh giao diện:**
 
-<img src="images/07-class-card.png" width="500">
+<img src="images/07-class-card.jpg" width="500">
 
 ### 4.4. SearchBar.js – Thanh tìm kiếm
 
@@ -324,25 +324,25 @@ export default function SearchBar({
 
 **Hình ảnh giao diện:**
 
-<img src="images/08-search-bar.png" width="500">
+<img src="images/08-search-bar.jpg" width="500">
 
 ## 5. Các màn hình của ứng dụng
 
 ### 5.1. Trang chủ
 
-<img src="images/01-home.png" width="500">
+<img src="images/01-home.jpg" width="500">
 
 ### 5.2. Quản lý sinh viên
 
-<img src="images/02-student.png" width="500">
+<img src="images/02-student.jpg" width="500">
 
 ### 5.3. Quản lý lớp học
 
-<img src="images/03-class.png" width="500">
+<img src="images/03-class.jpg" width="500">
 
 ### 5.4. Thống kê
 
-<img src="images/04-statistics.png" width="500">
+<img src="images/04-statistics.jpg" width="500">
 
 ## 6. Kết luận
 
